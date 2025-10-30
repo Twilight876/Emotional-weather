@@ -1,0 +1,5 @@
+{
+  "name": "Emotional Weather Dashboard",
+  "description": "This web app fetches data from sources like Reddit and visualizes the collective 'mood' or 'emotional climate' of different cities using Gemini for analysis and a unique animated barometer for display.",
+  "requestFramePermissions": []
+}
